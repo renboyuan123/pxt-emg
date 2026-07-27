@@ -1,0 +1,25 @@
+{
+    "name": "EMG Sensor for micro:bit",
+    "version": "0.0.1",
+    "description": "A MakeCode extension for muscle electrical signal (EMG) sensor, adapted from CheezsEMG library.",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "source/emg.h",
+        "source/emg.cpp"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "6.0.0",
+        "core": "6.0.0"
+    },
+    "preferred": true,
+    "cppDependencies": {
+        "emg": {
+            "files": ["source/emg.cpp"]
+        }
+    }
+}
